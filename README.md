@@ -22,3 +22,9 @@ Based on the machine learning feature importance analysis, I proposed the follow
 * **Pivot Away from Blanket Discounts:** The executive hypothesis was largely incorrect. The model proved that price sensitivity is only a minor contributor to customer attrition. Engaging in broad price-cutting strategies will needlessly damage company profits without significantly improving retention.
 * **Focus on Key Drivers (Margins & Usage):** The data shows that the true catalysts for churn are "Net margin and consumption over 12 months" and "Margin on power subscription." Retention teams should immediately redirect their efforts toward high-margin, heavy-consumption SMEs, especially those showing recent volatility in their energy usage.
 * **Next Steps for Optimization:** While the model successfully ranks risk and identifies primary drivers, the business should invest in targeted A/B testing. Continued experimentation will help determine the exact price-sensitivity thresholds that eventually push a customer to a competitor.
+
+---
+
+<br>
+
+![Certificate](Certificate-BCG.png)
